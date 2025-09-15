@@ -1,0 +1,63 @@
+running egg_info
+creating ../build/robot_bringup/robot_bringup.egg-info
+writing ../build/robot_bringup/robot_bringup.egg-info/PKG-INFO
+writing dependency_links to ../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt
+writing entry points to ../build/robot_bringup/robot_bringup.egg-info/entry_points.txt
+writing requirements to ../build/robot_bringup/robot_bringup.egg-info/requires.txt
+writing top-level names to ../build/robot_bringup/robot_bringup.egg-info/top_level.txt
+writing manifest file '../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+reading manifest file '../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/sch/ros2_ws/src/build/robot_bringup/build
+creating /home/sch/ros2_ws/src/build/robot_bringup/build/lib
+creating /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/mission_controller.py -> /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/__init__.py -> /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/safety_monitor.py -> /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+copying robot_bringup/mapless_mission_controller.py -> /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+running install
+running install_lib
+creating /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+copying /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup/mission_controller.py -> /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+copying /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup/__init__.py -> /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+copying /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup/safety_monitor.py -> /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+copying /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup/mapless_mission_controller.py -> /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+byte-compiling /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup/mission_controller.py to mission_controller.cpython-310.pyc
+byte-compiling /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup/safety_monitor.py to safety_monitor.cpython-310.pyc
+byte-compiling /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup/mapless_mission_controller.py to mapless_mission_controller.cpython-310.pyc
+running install_data
+creating /home/sch/ros2_ws/src/install/robot_bringup/share/ament_index
+creating /home/sch/ros2_ws/src/install/robot_bringup/share/ament_index/resource_index
+creating /home/sch/ros2_ws/src/install/robot_bringup/share/ament_index/resource_index/packages
+copying resource/robot_bringup -> /home/sch/ros2_ws/src/install/robot_bringup/share/ament_index/resource_index/packages
+copying package.xml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup
+creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+copying launch/mapping_launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+copying launch/localization.launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+copying launch/autonomous_slam_launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+copying launch/robot_description.launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+copying launch/nav2.launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+copying launch/mapless_mission_launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+copying launch/slam_toolbox.launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+copying config/localization_params.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+copying config/nav2_params.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+copying config/mapless_params.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+copying config/ekf.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+copying config/slam_toolbox_params.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+copying config/mission_waypoints.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/maps
+creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/urdf
+creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/rviz
+creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/scripts
+running install_egg_info
+Copying ../build/robot_bringup/robot_bringup.egg-info to /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.1-py3.10.egg-info
+running install_scripts
+Installing mapless_mission_controller script to /home/sch/ros2_ws/src/install/robot_bringup/lib/robot_bringup
+Installing mission_controller script to /home/sch/ros2_ws/src/install/robot_bringup/lib/robot_bringup
+Installing safety_monitor script to /home/sch/ros2_ws/src/install/robot_bringup/lib/robot_bringup
+writing list of installed files to '/home/sch/ros2_ws/src/build/robot_bringup/install.log'

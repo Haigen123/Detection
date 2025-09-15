@@ -1,0 +1,5 @@
+[console_scripts]
+mapless_mission_controller = robot_bringup.mapless_mission_controller:main
+mission_controller = robot_bringup.mission_controller:main
+safety_monitor = robot_bringup.safety_monitor:main
+

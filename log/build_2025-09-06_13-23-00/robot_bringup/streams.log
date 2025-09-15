@@ -1,0 +1,65 @@
+[1.098s] Invoking command in '/home/sch/ros2_ws/src/robot_bringup': PYTHONPATH=/home/sch/ros2_ws/src/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/robot_bringup build --build-base /home/sch/ros2_ws/src/build/robot_bringup/build install --record /home/sch/ros2_ws/src/build/robot_bringup/install.log --single-version-externally-managed install_data
+[1.500s] running egg_info
+[1.501s] creating ../build/robot_bringup/robot_bringup.egg-info
+[1.501s] writing ../build/robot_bringup/robot_bringup.egg-info/PKG-INFO
+[1.502s] writing dependency_links to ../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt
+[1.502s] writing entry points to ../build/robot_bringup/robot_bringup.egg-info/entry_points.txt
+[1.502s] writing requirements to ../build/robot_bringup/robot_bringup.egg-info/requires.txt
+[1.503s] writing top-level names to ../build/robot_bringup/robot_bringup.egg-info/top_level.txt
+[1.503s] writing manifest file '../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+[1.514s] reading manifest file '../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+[1.514s] adding license file 'LICENSE'
+[1.515s] writing manifest file '../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+[1.515s] running build
+[1.516s] running build_py
+[1.516s] creating /home/sch/ros2_ws/src/build/robot_bringup/build
+[1.516s] creating /home/sch/ros2_ws/src/build/robot_bringup/build/lib
+[1.516s] creating /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+[1.516s] copying robot_bringup/mission_controller.py -> /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+[1.517s] copying robot_bringup/__init__.py -> /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+[1.517s] copying robot_bringup/safety_monitor.py -> /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+[1.517s] copying robot_bringup/mapless_mission_controller.py -> /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup
+[1.518s] running install
+[1.518s] running install_lib
+[1.520s] creating /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+[1.520s] copying /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup/mission_controller.py -> /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+[1.520s] copying /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup/__init__.py -> /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+[1.521s] copying /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup/safety_monitor.py -> /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+[1.521s] copying /home/sch/ros2_ws/src/build/robot_bringup/build/lib/robot_bringup/mapless_mission_controller.py -> /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup
+[1.522s] byte-compiling /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup/mission_controller.py to mission_controller.cpython-310.pyc
+[1.526s] byte-compiling /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup/__init__.py to __init__.cpython-310.pyc
+[1.526s] byte-compiling /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup/safety_monitor.py to safety_monitor.cpython-310.pyc
+[1.527s] byte-compiling /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup/mapless_mission_controller.py to mapless_mission_controller.cpython-310.pyc
+[1.531s] running install_data
+[1.531s] creating /home/sch/ros2_ws/src/install/robot_bringup/share/ament_index
+[1.531s] creating /home/sch/ros2_ws/src/install/robot_bringup/share/ament_index/resource_index
+[1.532s] creating /home/sch/ros2_ws/src/install/robot_bringup/share/ament_index/resource_index/packages
+[1.532s] copying resource/robot_bringup -> /home/sch/ros2_ws/src/install/robot_bringup/share/ament_index/resource_index/packages
+[1.532s] copying package.xml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup
+[1.533s] creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+[1.533s] copying launch/mapping_launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+[1.533s] copying launch/localization.launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+[1.533s] copying launch/autonomous_slam_launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+[1.533s] copying launch/robot_description.launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+[1.534s] copying launch/nav2.launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+[1.534s] copying launch/mapless_mission_launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+[1.534s] copying launch/slam_toolbox.launch.py -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/launch
+[1.535s] creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+[1.535s] copying config/localization_params.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+[1.535s] copying config/nav2_params.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+[1.536s] copying config/mapless_params.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+[1.537s] copying config/ekf.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+[1.537s] copying config/slam_toolbox_params.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+[1.537s] copying config/mission_waypoints.yaml -> /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/config
+[1.538s] creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/maps
+[1.539s] creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/urdf
+[1.540s] creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/rviz
+[1.540s] creating /home/sch/ros2_ws/src/install/robot_bringup/share/robot_bringup/scripts
+[1.540s] running install_egg_info
+[1.544s] Copying ../build/robot_bringup/robot_bringup.egg-info to /home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.1-py3.10.egg-info
+[1.545s] running install_scripts
+[1.574s] Installing mapless_mission_controller script to /home/sch/ros2_ws/src/install/robot_bringup/lib/robot_bringup
+[1.574s] Installing mission_controller script to /home/sch/ros2_ws/src/install/robot_bringup/lib/robot_bringup
+[1.575s] Installing safety_monitor script to /home/sch/ros2_ws/src/install/robot_bringup/lib/robot_bringup
+[1.575s] writing list of installed files to '/home/sch/ros2_ws/src/build/robot_bringup/install.log'
+[1.612s] Invoked command in '/home/sch/ros2_ws/src/robot_bringup' returned '0': PYTHONPATH=/home/sch/ros2_ws/src/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sch/ros2_ws/src/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/robot_bringup build --build-base /home/sch/ros2_ws/src/build/robot_bringup/build install --record /home/sch/ros2_ws/src/build/robot_bringup/install.log --single-version-externally-managed install_data
